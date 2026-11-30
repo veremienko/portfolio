@@ -4,8 +4,8 @@ export function About() {
       <div className="wrap">
         <div className="cols">
           <p className="reveal">
-            Frontend Team Lead with a full-stack skill set. 10+ years in software development; at
-            eKreative I led a team of 3–4 developers.
+            Full-stack developer with 10+ years in software development. At eKreative I led a team
+            of 3–4 developers as Frontend Team Lead.
           </p>
           <div className="side reveal">
             Hands-on full-stack engineering across <b>React, TypeScript, Node.js and AWS</b>, paired
