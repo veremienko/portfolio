@@ -50,6 +50,7 @@ export const skillGroups: SkillGroup[] = [
       'gRPC',
       'Microservices',
       'PostgreSQL',
+      'MongoDB',
       'Prisma',
       'Drizzle ORM',
       'Redis',
